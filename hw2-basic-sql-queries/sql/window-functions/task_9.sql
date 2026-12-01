@@ -8,4 +8,5 @@ WITH RankedVideos AS (SELECT c.name                                             
                       GROUP BY v.channel_id, c.name, v.title)
 SELECT channel_name, title, likes_count, rank
 FROM RankedVideos
-WHERE rank <= 3;
+WHERE rank <= 3
+ORDER BY channel_name COLLATE "C", rank, title COLLATE "C";

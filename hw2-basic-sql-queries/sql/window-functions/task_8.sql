@@ -13,4 +13,7 @@ SELECT channel_name,
        ROUND(AVG(likes_count) OVER (PARTITION BY channel_id), 2)               AS avg_channel_likes,
        ROUND(likes_count - AVG(likes_count) OVER (PARTITION BY channel_id), 2) AS diff_from_avg
 FROM VideoStats
-ORDER BY channel_name, likes_count DESC;
+ORDER BY channel_name COLLATE "C",
+         likes_count DESC,
+         title COLLATE "C",
+         video_id ASC;

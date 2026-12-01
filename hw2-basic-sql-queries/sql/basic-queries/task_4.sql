@@ -5,4 +5,5 @@ SELECT
 FROM subscriptions s
 JOIN channels target ON s.target_channel_id = target.channel_id
 JOIN channels subscriber ON s.subscriber_channel_id = subscriber.channel_id
-WHERE s.subscriber_channel_id = 5;
+WHERE s.subscriber_channel_id = 5
+ORDER BY target.channel_id;
