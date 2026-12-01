@@ -1,4 +1,4 @@
-# Лабораторная работа №4 — CTE и подзапросы
+# ДЗ №4. Подзапросы и Common Table Expressions (CTE)
 
 ## Цель работы
 
@@ -10,7 +10,8 @@
 
 - [Описание структуры базы](data/schema.sql) — таблицы групп, студентов,
 	студенческих карт, курсов, слушателей и оценок.
-- [Тестовые данные](data/data.sql) — группы, студенты, записи на курсы и оценки.
+- [Тестовые данные](data/sample-data.sql) — группы, студенты, записи на курсы и
+  оценки.
 - [SQL-запрос](sql/cte_subqueries.sql) — итоговый аналитический запрос.
 
 ## Запуск
@@ -19,17 +20,17 @@
 данные, а затем запустите запрос:
 
 ```sql
-\i lab4/data/schema.sql
-\i lab4/data/data.sql
-\i lab4/sql/cte_subqueries.sql
+\i hw4-subqueries-ctes/data/schema.sql
+\i hw4-subqueries-ctes/data/sample-data.sql
+\i hw4-subqueries-ctes/sql/cte_subqueries.sql
 ```
 
 Через командную строку последовательность выглядит так:
 
 ```bash
-psql -d <имя_базы> -f lab4/data/schema.sql
-psql -d <имя_базы> -f lab4/data/data.sql
-psql -d <имя_базы> -f lab4/sql/cte_subqueries.sql
+psql -d <имя_базы> -f hw4-subqueries-ctes/data/schema.sql
+psql -d <имя_базы> -f hw4-subqueries-ctes/data/sample-data.sql
+psql -d <имя_базы> -f hw4-subqueries-ctes/sql/cte_subqueries.sql
 ```
 
 ## Логика решения

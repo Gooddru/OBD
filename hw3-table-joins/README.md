@@ -1,4 +1,4 @@
-# Лабораторная работа №3 — соединения таблиц
+# ДЗ №3. Объединение таблиц
 
 ## Цель работы
 
@@ -7,8 +7,8 @@
 
 ## Файлы
 
-- [Исходные данные](data/data.sql) — DDL и тестовые записи для таблиц `group`,
-	`student`, `course` и `course_listeners`.
+- [Схема и тестовые данные](data/schema-and-seed.sql) — DDL и тестовые записи
+  для таблиц `group`, `student`, `course` и `course_listeners`.
 - [SQL-запрос](sql/joins.sql) — итоговый запрос и
 	пояснение выбранных соединений.
 
@@ -18,15 +18,15 @@
 скрипт с данными, затем запрос лабораторной работы:
 
 ```sql
-\i lab3/data/data.sql
-\i lab3/sql/joins.sql
+\i hw3-table-joins/data/schema-and-seed.sql
+\i hw3-table-joins/sql/joins.sql
 ```
 
 Либо запустите те же файлы через `psql`:
 
 ```bash
-psql -d <имя_базы> -f lab3/data/data.sql
-psql -d <имя_базы> -f lab3/sql/joins.sql
+psql -d <имя_базы> -f hw3-table-joins/data/schema-and-seed.sql
+psql -d <имя_базы> -f hw3-table-joins/sql/joins.sql
 ```
 
 ## Описание запроса
