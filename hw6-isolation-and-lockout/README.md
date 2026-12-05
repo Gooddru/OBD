@@ -32,21 +32,21 @@
 
 ```bash
 createdb hw6
-psql -d hw6 -f hw-6-Isolation-and-lockout/data/schema.sql
-psql -d hw6 -f hw-6-Isolation-and-lockout/data/sample-data.sql
-psql -d hw6 -f hw-6-Isolation-and-lockout/data/test-data.sql
-psql -d hw6 -f hw-6-Isolation-and-lockout/sql/monthly-stats-view.sql
-psql -d hw6 -f hw-6-Isolation-and-lockout/sql/transfer-channel-creator.sql
+psql -d hw6 -f hw6-isolation-and-lockout/data/schema.sql
+psql -d hw6 -f hw6-isolation-and-lockout/data/sample-data.sql
+psql -d hw6 -f hw6-isolation-and-lockout/data/test-data.sql
+psql -d hw6 -f hw6-isolation-and-lockout/sql/monthly-stats-view.sql
+psql -d hw6 -f hw6-isolation-and-lockout/sql/transfer-channel-creator.sql
 ```
 
 Затем выполните проверочные запросы:
 
 ```bash
-psql -d hw6 -f hw-6-Isolation-and-lockout/sql/top-videos.sql
-psql -d hw6 -f hw-6-Isolation-and-lockout/tests/view-check.sql
-psql -d hw6 -f hw-6-Isolation-and-lockout/tests/members-check.sql
-psql -d hw6 -f hw-6-Isolation-and-lockout/tests/transfer-scenarios.sql
-psql -d hw6 -f hw-6-Isolation-and-lockout/tests/verify.sql
+psql -d hw6 -f hw6-isolation-and-lockout/sql/top-videos.sql
+psql -d hw6 -f hw6-isolation-and-lockout/tests/view-check.sql
+psql -d hw6 -f hw6-isolation-and-lockout/tests/members-check.sql
+psql -d hw6 -f hw6-isolation-and-lockout/tests/transfer-scenarios.sql
+psql -d hw6 -f hw6-isolation-and-lockout/tests/verify.sql
 ```
 
 Для выполнения `safe-delete.sql` задайте номер канала через переменную `psql`
@@ -54,7 +54,7 @@ psql -d hw6 -f hw-6-Isolation-and-lockout/tests/verify.sql
 
 ```sql
 \set channel_id 3
-\i hw-6-Isolation-and-lockout/sql/safe-delete.sql
+\i hw6-isolation-and-lockout/sql/safe-delete.sql
 ```
 
 Скрипт не удалит канал, если это единственный канал аккаунта.
