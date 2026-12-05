@@ -1,0 +1,5 @@
+author_id,author_name,video_id,video_title,total_likes,non_sub_likes,non_sub_share
+1,Neo Coding,20,SQL Window Functions,12,10,0.8333
+1,Neo Coding,21,MVCC и уровни изоляции,15,12,0.8
+1,Neo Coding,22,Блокировки FOR UPDATE,10,8,0.8
+3,Trinity Tech,26,Обзор PostgreSQL 17,10,8,0.8

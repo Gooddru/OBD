@@ -1,0 +1,7 @@
+rank_pos,channel_id,channel_name,channel_created_at,videos_count,unique_likers,unique_commenters,new_subscribers,total_score
+1,1,Neo Coding,2026-12-05 11:45:25.141111 +00:00,8,15,3,3,29
+2,3,Trinity Tech,2026-12-05 11:45:25.141111 +00:00,3,16,1,8,28
+3,4,Red Pill,2026-12-05 11:45:25.141111 +00:00,1,1,0,0,2
+4,18,Early Indie,2026-12-03 11:45:33.174939 +00:00,1,0,0,0,1
+5,2,Neo Music,2026-12-05 11:45:25.141111 +00:00,1,0,0,0,1
+6,19,Tie Alpha,2026-12-05 11:45:25.141111 +00:00,1,0,0,0,1
