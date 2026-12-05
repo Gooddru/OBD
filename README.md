@@ -16,7 +16,7 @@
 | [Домашняя работа 3](./hw3-table-joins/) | Соединение таблиц | SQL (PostgreSQL) |
 | [Домашняя работа 4](./hw4-subqueries-ctes/) | Подзапросы и общие табличные выражения (CTE) | SQL (PostgreSQL) |
 | [Домашняя работа 5](./hw5-triggers-and-procedures/) | Триггеры и хранимые процедуры | SQL (PostgreSQL) |
-| [Домашняя работа 6](./hw6-isolation-and-lockout/) | Уровни изоляции и блокировки | SQL (PostgreSQL) |
+| [Домашняя работа 6](./hw6-isolation-and-lockout/) | Изоляция и блокировка | SQL (PostgreSQL) |
 
 ## Структура каталогов
 
